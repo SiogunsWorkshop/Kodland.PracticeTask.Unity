@@ -1,4 +1,6 @@
-﻿# Poważne Błędy
+Build dostępny w repozytorium jako archiwum .zip ([link](https://github.com/SiogunsWorkshop/Kodland.PracticeTask.Unity/blob/main/Build.zip))
+ 
+ # Poważne Błędy
 
 ### PlayerController.cs:
 - Nierozpoznana przestrzeń nazw UnityEngine.UI (błąd kompilacji); brak odpowiedniego pakietu w projekcie (com.unity.ugui)
